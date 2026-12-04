@@ -15,12 +15,15 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://vantor-nu.vercel.app"),
+
   title: {
     default: "VANTOR | Modern Men's Fashion",
     template: "%s | VANTOR",
   },
+
   description:
     "Discover VANTOR — modern men's streetwear and everyday fashion. Explore stylish clothing with a premium look at accessible prices.",
+
   keywords: [
     "VANTOR",
     "men's fashion",
@@ -29,6 +32,11 @@ export const metadata: Metadata = {
     "men's outfits",
     "Indian fashion",
   ],
+
+  verification: {
+    google: "aNa4n5qvOAhrcgcv9T-Lyy499v7vMCn3BKSBK4dYU2A",
+  },
+
   openGraph: {
     title: "VANTOR | Modern Men's Fashion",
     description:
@@ -38,6 +46,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
   },
+
   robots: {
     index: true,
     follow: true,
